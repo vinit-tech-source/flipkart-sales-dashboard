@@ -1,6 +1,6 @@
 # Flipkart Electronics Sales Dashboard (2025)
 
-This repository contains a comprehensive Power BI dashboard and the associated dataset for analyzing Flipkart electronics sales data across India for the year 2025. This project was completed as an internship task to demonstrate data analytics and visualization skills.
+This repository contains a comprehensive Power BI dashboard and the associated dataset for analyzing Flipkart electronics sales data across India for the July 2025. This project was completed as an internship task to demonstrate data analytics and visualization skills.
 
 ## 📊 Dataset: Flipkart Electronics Sales — India (2025)
 The dataset (`dataset.xlsx`) is included in this repository.
